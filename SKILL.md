@@ -19,6 +19,7 @@ triggers:
   - "workflow orchestration"
   - "HPC pipeline"
   - "cloud pipeline nextflow"
+disable-model-invocation: true
 ---
 
 # Nextflow Pipelines
